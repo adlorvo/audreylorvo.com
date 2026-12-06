@@ -1,8 +1,8 @@
 /* VOICE  work: a portfolio a hiring manager scans in thirty seconds
-   IDEA   a clear public record, set in Public Sans (the U.S. government's typeface), like a well-made agency report
+   IDEA   a clear public record, set in Libre Franklin, like a well-made newspaper or agency report
    PICTURE the timeline itself: a forest-green spine with large hanging years and entries on alternating sides
    COLOUR white ground, green-black ink, forest green masthead field; three category marks: forest, river blue, ochre
-   TYPE   Public Sans throughout, weight contrast does the work (800 name, 700 titles, 400 text)
+   TYPE   Libre Franklin throughout, weight contrast does the work (800 name, 700 titles, 400 text)
    LAYOUT laptop: green masthead band, filter row, centred spine with entries alternating; phone: spine on the left, entries stacked */
 
 :root{color-scheme:light dark;
@@ -25,7 +25,7 @@
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:2px}
