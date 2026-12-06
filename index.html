@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Audrey Lorvo</title>
+<meta name="description" content="Audrey Lorvo is a Solutions Engineer at Tolemi with a background in AI risk research at MIT and AI policy at J-PAL.">
+<meta property="og:title" content="Audrey Lorvo">
+<meta property="og:description" content="Data systems for city governments, with a background in AI policy and AI risk research.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://audreylorvo.com">
+<meta property="og:image" content="https://audreylorvo.com/assets/social-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Audrey Lorvo, Berkeley, CA. Data systems for city governments, with a background in AI policy and AI risk research.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317432c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Arial' font-weight='700' font-size='15' fill='%23fff'%3EAL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="masthead">
+  <nav class="wrap site-nav" aria-label="Site">
+    <a href="./" aria-current="page">Home</a>
+    <a href="work.html">Work</a>
+  </nav>
+  <div class="wrap mast-grid">
+    <div class="mast-text">
+      <h1 id="name">Audrey Lorvo</h1>
+      <p class="loc" id="loc"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5c-3.9 0-7 3-7 6.9 0 5.1 6.2 11.4 6.5 11.7.3.3.7.3 1 0 .3-.3 6.5-6.6 6.5-11.7 0-3.9-3.1-6.9-7-6.9Zm0 9.6a2.7 2.7 0 1 1 0-5.4 2.7 2.7 0 0 1 0 5.4Z"/></svg><span id="loc-text">Berkeley, CA</span></p>
+      <p class="bio" id="bio-short"></p>
+      <div class="more" id="more" hidden><p id="bio-medium"></p></div>
+      <div class="mast-actions">
+        <button type="button" class="more-btn" id="more-btn" aria-expanded="false" aria-controls="more">More about me</button>
+        <nav class="mast-links" id="mast-links" aria-label="Profiles"></nav>
+      </div>
+    </div>
+    <figure class="portrait" id="portrait" hidden></figure>
+  </div>
+</header>
+
+<main>
+  <section class="filters-band" aria-label="Filter the timeline">
+    <div class="wrap filters">
+      <div class="filter-line">
+        <p class="filters-label" id="filters-label">Highlight a theme</p>
+        <div class="filter-row" id="filter-row" role="group" aria-labelledby="filters-label"></div>
+      </div>
+      <div class="filter-line">
+        <p class="filters-label" id="types-label">Or a category</p>
+        <div class="filter-row" id="type-row" role="group" aria-labelledby="types-label"></div>
+        <button type="button" class="chip reset" id="filter-reset" hidden>Show everything</button>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="timeline-band" aria-label="Timeline">
+    <ol class="wrap timeline" id="timeline"></ol>
+  </section>
+
+  <section class="beyond" aria-labelledby="beyond-title">
+    <div class="wrap beyond-grid">
+      <h2 id="beyond-title">Life outside work</h2>
+      <ul class="facts" id="facts"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p>Audrey Lorvo</p>
+    <nav class="foot-links" id="foot-links" aria-label="Profiles"></nav>
+  </div>
+</footer>
+
+<noscript><p class="wrap">This page needs JavaScript to show the timeline. You can find me on <a href="https://www.linkedin.com/in/audrey-lorvo/">LinkedIn</a>.</p></noscript>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
